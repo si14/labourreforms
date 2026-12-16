@@ -3,8 +3,8 @@
   "stats": {
     "total": 40,
     "lords": 3,
-    "commons": 2,
-    "final": 0,
+    "commons": 1,
+    "final": 1,
     "enacted": 30
   },
   "bills": [
@@ -161,7 +161,7 @@
             "state": "future"
           }
         ],
-        "last_update": "15 December 2026"
+        "last_update": "16 December 2026"
       },
       "enacted": null,
       "parliament_id": 4030,
@@ -822,24 +822,24 @@
         "ft": null,
         "parliament": "<p>A Bill to Make provision, including provision amending the Network and Information Systems Regulations 2018, about the security and resilience of network and information systems used or relied on in connection with the carrying on of essential activities.</p>"
       },
-      "display_stage": "commons",
-      "seq_stage": "first_house",
+      "display_stage": "final",
+      "seq_stage": "final",
       "progress": {
         "stages": [
           {
             "stage": "Commons",
-            "state": "passing"
+            "state": "passed"
           },
           {
             "stage": "Lords",
-            "state": "future"
+            "state": "passed"
           },
           {
             "stage": "Assent",
-            "state": "future"
+            "state": "passing"
           }
         ],
-        "last_update": "15 December 2026"
+        "last_update": "16 December 2026"
       },
       "enacted": null,
       "parliament_id": 4035,
