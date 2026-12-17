@@ -1,9 +1,9 @@
 {
-  "last_update": "16 December 2026",
+  "last_update": "17 December 2026",
   "stats": {
     "total": 40,
-    "lords": 3,
-    "commons": 1,
+    "lords": 2,
+    "commons": 2,
     "final": 1,
     "enacted": 30
   },
@@ -144,17 +144,17 @@
         "ft": null,
         "parliament": "<p>A Bill to make provision about railways and railway services; and for connected purposes.</p>"
       },
-      "display_stage": "lords",
-      "seq_stage": "second_house",
+      "display_stage": "commons",
+      "seq_stage": "first_house",
       "progress": {
         "stages": [
           {
             "stage": "Commons",
-            "state": "passed"
+            "state": "passing"
           },
           {
             "stage": "Lords",
-            "state": "passing"
+            "state": "future"
           },
           {
             "stage": "Assent",
@@ -363,7 +363,7 @@
       "seq_stage": "final",
       "progress": null,
       "enacted": {
-        "enacted_for": "1 year, 14 days"
+        "enacted_for": "1 year, 15 days"
       },
       "parliament_id": 3929,
       "context_url": null
@@ -727,7 +727,7 @@
             "state": "future"
           }
         ],
-        "last_update": "10 December 2026"
+        "last_update": "17 December 2026"
       },
       "enacted": null,
       "parliament_id": 4019,
@@ -783,7 +783,7 @@
             "state": "future"
           }
         ],
-        "last_update": "15 December 2026"
+        "last_update": "16 December 2026"
       },
       "enacted": null,
       "parliament_id": 4022,
