@@ -1,5 +1,5 @@
 {
-  "last_update": "25 December 2026",
+  "last_update": "26 December 2026",
   "stats": {
     "total": 40,
     "lords": 2,
@@ -85,7 +85,7 @@
       "seq_stage": "final",
       "progress": null,
       "enacted": {
-        "enacted_for": "1 year, 7 days"
+        "enacted_for": "1 year, 8 days"
       },
       "parliament_id": 3946,
       "context_url": null
@@ -106,7 +106,7 @@
       "seq_stage": "final",
       "progress": null,
       "enacted": {
-        "enacted_for": "1 year, 7 days"
+        "enacted_for": "1 year, 8 days"
       },
       "parliament_id": 3737,
       "context_url": null
@@ -204,7 +204,7 @@
       "seq_stage": "final",
       "progress": null,
       "enacted": {
-        "enacted_for": "1 year, 9 months"
+        "enacted_for": "1 year, 10 months"
       },
       "parliament_id": 3751,
       "context_url": null
@@ -363,7 +363,7 @@
       "seq_stage": "final",
       "progress": null,
       "enacted": {
-        "enacted_for": "1 year, 23 days"
+        "enacted_for": "1 year, 24 days"
       },
       "parliament_id": 3929,
       "context_url": null
@@ -426,7 +426,7 @@
       "seq_stage": "final",
       "progress": null,
       "enacted": {
-        "enacted_for": "1 year, 9 months"
+        "enacted_for": "1 year, 10 months"
       },
       "parliament_id": 3733,
       "context_url": null
@@ -693,7 +693,7 @@
       "seq_stage": "final",
       "progress": null,
       "enacted": {
-        "enacted_for": "1 year, 7 days"
+        "enacted_for": "1 year, 8 days"
       },
       "parliament_id": 3884,
       "context_url": null
